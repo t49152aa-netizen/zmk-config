@@ -1,0 +1,13 @@
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/pointing.h>
+
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+
+        default_layer {
+            /* D0 を GND とつなぐと左クリック */
+            bindings = <&mkp LCLK>;
+        };
+    };
+};

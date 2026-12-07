@@ -12,3 +12,11 @@ include:
     snippet: zmk-usb-logging
     cmake-args: -DCONFIG_PMW3610_LOG_LEVEL_DBG=y -DCONFIG_PMW3610_INIT_POWER_UP_EXTRA_DELAY_MS=1000 -DCONFIG_LOG_PROCESS_THREAD_STARTUP_DELAY_MS=8000 -DCONFIG_ZMK_SPLIT=n -DCONFIG_LOG_BUFFER_SIZE=8192
     artifact-name: my_keyboard_left_debug
+  # ブレッドボード用: トラックボール単体テスト（NFC ピン不使用、新基板と同じピン）
+  - board: seeeduino_xiao_ble
+    shield: tb_test
+  - board: seeeduino_xiao_ble
+    shield: tb_test
+    snippet: zmk-usb-logging
+    cmake-args: -DCONFIG_PMW3610_LOG_LEVEL_DBG=y -DCONFIG_PMW3610_INIT_POWER_UP_EXTRA_DELAY_MS=1000 -DCONFIG_LOG_PROCESS_THREAD_STARTUP_DELAY_MS=8000 -DCONFIG_LOG_BUFFER_SIZE=8192
+    artifact-name: tb_test_debug
